@@ -1,6 +1,6 @@
 ---
 # defaults file for skaffold
-skaffold_ver: v2.15.0
+skaffold_ver: v2.25.0
 skaffold_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -398,3 +398,156 @@ skaffold_checksums:
     linux-amd64: sha256:089d45bca89437ef47739cf01f1d50c50855ccb483bf18b43a8303d12005c8c5
     # https://storage.googleapis.com/skaffold/releases/v2.15.0/skaffold-linux-arm64
     linux-arm64: sha256:f50dbef0386b0f8211cfaa94ee0f90538f852d21e578ee84f8d674006798af03
+  v2.16.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.16.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:860bcb3bed7f2cbd27fa14d230745c580fa635edd678d767c2e57acf8d2f69ea
+    # https://storage.googleapis.com/skaffold/releases/v2.16.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:b044c4936f2e519dcc58cd7d4027a0275a605b810395e6840b143f4a6349f2b9
+    # https://storage.googleapis.com/skaffold/releases/v2.16.0/skaffold-linux-amd64
+    linux-amd64: sha256:6995cb17602a77227ac772639bd3bcb6e145b60a603dfa1c51c6f9c1ccd6cf3f
+    # https://storage.googleapis.com/skaffold/releases/v2.16.0/skaffold-linux-arm64
+    linux-arm64: sha256:518e6397c79f540c4250d9050748bc59de077b8674d0d1df6bc42db4625e0fe6
+  v2.16.1:
+    # https://storage.googleapis.com/skaffold/releases/v2.16.1/skaffold-darwin-amd64
+    darwin-amd64: sha256:ed4c6cd0c82f48908db6bc1210b2f609bb5672b340ad1fbaa092ed2c6acedeb5
+    # https://storage.googleapis.com/skaffold/releases/v2.16.1/skaffold-darwin-arm64
+    darwin-arm64: sha256:135916bc0d3250857c2dbe8b12da4dd21a38a7d5ef96926cf14ed94226343694
+    # https://storage.googleapis.com/skaffold/releases/v2.16.1/skaffold-linux-amd64
+    linux-amd64: sha256:1cbeea85aa14ba603dbc2bbdfa7bfde5644d7988beed0fdc0fd1c67298d4cf67
+    # https://storage.googleapis.com/skaffold/releases/v2.16.1/skaffold-linux-arm64
+    linux-arm64: sha256:b68fa949b7a918935641061b5bf3917e0be3a5ecaa591169f7cc0f8362c3fb82
+  v2.17.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.17.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:49e924b50c990948aa6e56cd82ef8f8f9f15321d206b34123812f38306dc0bbe
+    # https://storage.googleapis.com/skaffold/releases/v2.17.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:974f22d80bd2a71203e949b32dd52a037fa9c355fb5d60849f2e9e43ea9953af
+    # https://storage.googleapis.com/skaffold/releases/v2.17.0/skaffold-linux-amd64
+    linux-amd64: sha256:12d16e5c18b0232cbe0854d3e8b1581a98e58c1a415b060d4b5da70e43a17708
+    # https://storage.googleapis.com/skaffold/releases/v2.17.0/skaffold-linux-arm64
+    linux-arm64: sha256:29ae6293bdf912840be813e2ba2b3081f38961cb5577a2daa62bced5dc775107
+  v2.17.1:
+    # https://storage.googleapis.com/skaffold/releases/v2.17.1/skaffold-darwin-amd64
+    darwin-amd64: sha256:d94d7a1891536f713707ce6dc4d837d2978d57a13984a5b3d4dee6909d070ad2
+    # https://storage.googleapis.com/skaffold/releases/v2.17.1/skaffold-darwin-arm64
+    darwin-arm64: sha256:f03693bbbd465437bcc19c6fa826dacdccf3a9038e6b60cdd4bc2166eac93c21
+    # https://storage.googleapis.com/skaffold/releases/v2.17.1/skaffold-linux-amd64
+    linux-amd64: sha256:b4c215eccd09b2fc7c688fd0845cdd8b7eb8de0fdc2d9fbbd1148af62a9ea0e8
+    # https://storage.googleapis.com/skaffold/releases/v2.17.1/skaffold-linux-arm64
+    linux-arm64: sha256:f3254b5eec015ef05a60baa9e969438875e6aff712d9b06c9302877d2fd0b682
+  v2.17.2:
+    # https://storage.googleapis.com/skaffold/releases/v2.17.2/skaffold-darwin-amd64
+    darwin-amd64: sha256:5aeae6947f6643b34dab4953faf013c1dd682d49d6ddeb4c9eae226f3eebc394
+    # https://storage.googleapis.com/skaffold/releases/v2.17.2/skaffold-darwin-arm64
+    darwin-arm64: sha256:de5b6771d85ae92c5a526d406ccc8810293275156299b30ce9c3deec9e3fbdfe
+    # https://storage.googleapis.com/skaffold/releases/v2.17.2/skaffold-linux-amd64
+    linux-amd64: sha256:5ad1198a63a9972d5c4651cd0afc53be6eef8600b14a25d36c7d2dfe2358d0aa
+    # https://storage.googleapis.com/skaffold/releases/v2.17.2/skaffold-linux-arm64
+    linux-arm64: sha256:9112deec9d4176027c74b915187857840861ee47b9a866eac5c0cb6f4f547891
+  v2.17.3:
+    # https://storage.googleapis.com/skaffold/releases/v2.17.3/skaffold-darwin-amd64
+    darwin-amd64: sha256:93ffb0e5e2ab192fda3a72c189185b25db16be2a061b8c635d87a40b110074ff
+    # https://storage.googleapis.com/skaffold/releases/v2.17.3/skaffold-darwin-arm64
+    darwin-arm64: sha256:6c6991dee3f91426e0630647650eaaa7e771b2f2714bd5c9e7a758d395eab1ef
+    # https://storage.googleapis.com/skaffold/releases/v2.17.3/skaffold-linux-amd64
+    linux-amd64: sha256:bba31c12abbb956a21ad09158b1d92147953271ed3974da8c3e669b49c6c1a5a
+    # https://storage.googleapis.com/skaffold/releases/v2.17.3/skaffold-linux-arm64
+    linux-arm64: sha256:d7ca90b9fb763bce7d8e1ba8769b4bec50b2613e792ad4085622a994f50a2c45
+  v2.18.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.18.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:3ddcfd104e09af3ab928baf9beab7c38dacde9bcf41de4b7017d82c05325a114
+    # https://storage.googleapis.com/skaffold/releases/v2.18.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:81114867b94f285be5b0cf88d8a99859e136892404881bc433cb152b20a63ef1
+    # https://storage.googleapis.com/skaffold/releases/v2.18.0/skaffold-linux-amd64
+    linux-amd64: sha256:8f62095ba8c282c03ad7b4987fbaf4f29b289fd6cbafb0351effd49f73f0240d
+    # https://storage.googleapis.com/skaffold/releases/v2.18.0/skaffold-linux-arm64
+    linux-arm64: sha256:413308045750a24be4becacbb799faa6513f71446883c4eb4cd95c90e63623da
+  v2.18.1:
+    # https://storage.googleapis.com/skaffold/releases/v2.18.1/skaffold-darwin-amd64
+    darwin-amd64: sha256:f03cd75482ccd6779d586bbb6d1dcf52d384851e4f5fc2d94296b7249f600a4c
+    # https://storage.googleapis.com/skaffold/releases/v2.18.1/skaffold-darwin-arm64
+    darwin-arm64: sha256:41d64d2e11920d569b9a78e8545f205a3131a7eabaf3ebf5178b983e2cff1cfe
+    # https://storage.googleapis.com/skaffold/releases/v2.18.1/skaffold-linux-amd64
+    linux-amd64: sha256:500ab795d5e4e162b3aeed161e28b71d54d2478c1df94f2dd21310ebc33c8646
+    # https://storage.googleapis.com/skaffold/releases/v2.18.1/skaffold-linux-arm64
+    linux-arm64: sha256:c01dbdf4fc9a342295bf07438b2ec74c32901646f2a03dc6fb0f751063af66c2
+  v2.18.2:
+    # https://storage.googleapis.com/skaffold/releases/v2.18.2/skaffold-darwin-amd64
+    darwin-amd64: sha256:95f39814048299d23abff0644412aa950547f7f68ad5d43f7c8cbfe956736d9d
+    # https://storage.googleapis.com/skaffold/releases/v2.18.2/skaffold-darwin-arm64
+    darwin-arm64: sha256:895aa9a5028cd4d74a7ff615dd9bc6a5b0775cd5a9ce05182b7b3498af4bc7b8
+    # https://storage.googleapis.com/skaffold/releases/v2.18.2/skaffold-linux-amd64
+    linux-amd64: sha256:f8d7fa6b1a2e973452365b64b47126d0b120b7dca385df059357a7106e8a420e
+    # https://storage.googleapis.com/skaffold/releases/v2.18.2/skaffold-linux-arm64
+    linux-arm64: sha256:bbc32d0bedf230c3f43f2895de0574acf251b16dfaca1821c1f9fe56551ea573
+  v2.18.3:
+    # https://storage.googleapis.com/skaffold/releases/v2.18.3/skaffold-darwin-amd64
+    darwin-amd64: sha256:f4adc30d7ff0c612342b05250db65c2b9fb4da683728f7e6474b72ee27290616
+    # https://storage.googleapis.com/skaffold/releases/v2.18.3/skaffold-darwin-arm64
+    darwin-arm64: sha256:a47083da351cd2fb2cd4faacc29d8a3af0046593a147111c18a7cc5ec3d5b5e0
+    # https://storage.googleapis.com/skaffold/releases/v2.18.3/skaffold-linux-amd64
+    linux-amd64: sha256:d8bfce071e3e3096736f12f0233d24f16d4baedaadd2181e1eaa1865a346ec3f
+    # https://storage.googleapis.com/skaffold/releases/v2.18.3/skaffold-linux-arm64
+    linux-arm64: sha256:96dc3c6eeb5861c821010ea9d2e0eef14baa48abb613f850070a539be86b7aba
+  v2.19.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.19.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:0381abda41e74320b307ec3ddc46b377d11e8fb13d5be91cc3ea47a0ba23757b
+    # https://storage.googleapis.com/skaffold/releases/v2.19.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:0bda095e143475aba2a689f286affed5873d381b4cdacc2b49ee8571cfb01655
+    # https://storage.googleapis.com/skaffold/releases/v2.19.0/skaffold-linux-amd64
+    linux-amd64: sha256:8794026e7f0c2fb04c44ebc6a8f4f446a7a68dde8f8868ac5b701903b7973e19
+    # https://storage.googleapis.com/skaffold/releases/v2.19.0/skaffold-linux-arm64
+    linux-arm64: sha256:206b35b063aa327966048c1637e5380c11db38cf30019e01cc93f2aa8097c049
+  v2.20.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.20.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:acf0f63d818cd65300cad92d57b450ed7a99011bafb98b651276ffe9a0fcabb0
+    # https://storage.googleapis.com/skaffold/releases/v2.20.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:73478a431c17674d2f75d2c6e2fcbf35aa019de4ad6027e5573cc0f581767fbc
+    # https://storage.googleapis.com/skaffold/releases/v2.20.0/skaffold-linux-amd64
+    linux-amd64: sha256:de75d5697d4a14d6a5e87105671ef9a30990270ab14ad301913f8f8d41a1ecca
+    # https://storage.googleapis.com/skaffold/releases/v2.20.0/skaffold-linux-arm64
+    linux-arm64: sha256:0062e1ff61f35200168454fa5a836306dd30b51acf30999d5d8836770d70ad2f
+  v2.21.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.21.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:2880e06351c21765fe98ecb67abd41b4a326822ec1ea2bafa1c611ee5e8adcd6
+    # https://storage.googleapis.com/skaffold/releases/v2.21.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:6c04f832356f7e840b470485d5a97fc21f4ef73a3cfd3050c067f1c9f68f43df
+    # https://storage.googleapis.com/skaffold/releases/v2.21.0/skaffold-linux-amd64
+    linux-amd64: sha256:255bc19ec6ccd8bca3fd122996d2cafd1af0abf3c3740a5b554931ce7b17a10e
+    # https://storage.googleapis.com/skaffold/releases/v2.21.0/skaffold-linux-arm64
+    linux-arm64: sha256:48edae2fe22b8aad4e5f67ee4e9708bc242f2c3399128eaf1c2b1b506a90df40
+  v2.22.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.22.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:2467ab78bd1a92bd4466218a7d6a820a5242432b49fe9a438958b0ffd7007f83
+    # https://storage.googleapis.com/skaffold/releases/v2.22.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:bbc68d0107c3763c775dc4e5a8f0ae2bdc410cdfa50291cd07f8d449750ce05b
+    # https://storage.googleapis.com/skaffold/releases/v2.22.0/skaffold-linux-amd64
+    linux-amd64: sha256:a6a4b9c58344da4b41af762ae220e45ea96ffc4664ee4b1f65cdcc8a0b693608
+    # https://storage.googleapis.com/skaffold/releases/v2.22.0/skaffold-linux-arm64
+    linux-arm64: sha256:80392587938e303d19c00c2600e3945fc9b6436a3bc4cb37130bbb98576c04e0
+  v2.23.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.23.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:2a10d49399eaa87794af73a1f0687d6501d72a15ece60de2c3b712248fe583e4
+    # https://storage.googleapis.com/skaffold/releases/v2.23.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:91723c608562b11cbbdd1df8596e8bb54ab4d7069184ba1e29497bba8d69047c
+    # https://storage.googleapis.com/skaffold/releases/v2.23.0/skaffold-linux-amd64
+    linux-amd64: sha256:c44fb83ec88a9ed2945f3326a6d6b78bb957354535f0efcf653413bcd0e9510d
+    # https://storage.googleapis.com/skaffold/releases/v2.23.0/skaffold-linux-arm64
+    linux-arm64: sha256:d7905e255319c250302cf52285abe68e59699a91534a5e2be06613186d1916dd
+  v2.24.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.24.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:d1fdc22b3ca5d99590943d6c476c494bd7862147af002fee7ab1b0237f90d926
+    # https://storage.googleapis.com/skaffold/releases/v2.24.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:b30ff1735839adf96f3116a0e5ca63ddad37e33a3d6123a5c209ad77ea389c8b
+    # https://storage.googleapis.com/skaffold/releases/v2.24.0/skaffold-linux-amd64
+    linux-amd64: sha256:702344081860a587c57937cd55dfa2e70f124c05d6fb845319832ee23fd144a8
+    # https://storage.googleapis.com/skaffold/releases/v2.24.0/skaffold-linux-arm64
+    linux-arm64: sha256:a8331e599223ad9df489b4d956704505b888c24b0d89abf26a0fe61c58d10fc5
+  v2.25.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:91facde91ba713328adb408be1949f538a5a5dcaee6a3b93725a2c5703bbbb5d
+    # https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:9adda767c94806827bcb22f2f7a9077bbde6b481331e891f9a7191e2f225dd27
+    # https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-linux-amd64
+    linux-amd64: sha256:42b9e2e3246c19b78fcc53dd60cc7ded1da8704293886b909a2a02b9bef34d20
+    # https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-linux-arm64
+    linux-arm64: sha256:416f5fed2009c2b4adc62ae887ee5fc19ff08cc8a0250b81d8682d55626a75fd
