@@ -43,7 +43,7 @@ dlver () {
     dl "$ver" linux arm64
 }
 
-for v in "${@:-v2.25.0}"
+for v in "${@:-v2.26.0}"
 do
     dlver "$v"
 done
