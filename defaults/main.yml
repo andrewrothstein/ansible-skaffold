@@ -1,6 +1,6 @@
 ---
 # defaults file for skaffold
-skaffold_ver: v2.25.0
+skaffold_ver: v2.26.0
 skaffold_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -551,3 +551,12 @@ skaffold_checksums:
     linux-amd64: sha256:42b9e2e3246c19b78fcc53dd60cc7ded1da8704293886b909a2a02b9bef34d20
     # https://storage.googleapis.com/skaffold/releases/v2.25.0/skaffold-linux-arm64
     linux-arm64: sha256:416f5fed2009c2b4adc62ae887ee5fc19ff08cc8a0250b81d8682d55626a75fd
+  v2.26.0:
+    # https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-darwin-amd64
+    darwin-amd64: sha256:8d8143c2bc525e468e2746b865f157d1593d042c5a892f9f4a998969e6d95a66
+    # https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-darwin-arm64
+    darwin-arm64: sha256:b366eceeee29646c92949a5609461360cce25b6c1ec99e0a2100d38e2e4fb743
+    # https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-linux-amd64
+    linux-amd64: sha256:29ddc9e660d7a244ed8e896391720c0c9ffb30c8a388df0714ff868f58597f8e
+    # https://storage.googleapis.com/skaffold/releases/v2.26.0/skaffold-linux-arm64
+    linux-arm64: sha256:3c5cef74dc734cef7571123d15dab354fa903616ef2af38f451165e885ad942d
